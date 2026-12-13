@@ -1,0 +1,5 @@
+-- NOT APPLIED AUTOMATICALLY. Needs your decision: it breaks the public Vercel dashboard unless the
+-- dashboard also signs in. Inspect schema.sql first and adjust the policy/grant names to match it.
+-- revoke select on public.readings from anon;
+-- drop policy if exists <existing anon read policy name> on public.readings;
+-- create policy readings_read_auth on public.readings for select to authenticated using (true);
